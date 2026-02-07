@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A Letter for You 💌</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      background: #fff1f4;
+      font-family: Georgia, serif;
+      text-align: center;
+      padding-top: 60px;
+    }
+
+    .hint {
+      color: #cc6f8e;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    .cat {
+      font-size: 80px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .cat:active {
+      transform: scale(0.95);
+    }
+
+    .envelope {
+      font-size: 40px;
+      margin-top: -10px;
+    }
+
+    .letter {
+      background: white;
+      margin: 25px auto;
+      padding: 20px;
+      width: 85%;
+      max-width: 320px;
+      border-radius: 12px;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+
+      opacity: 0;
+      transform: translateY(40px);
+      max-height: 0;
+      overflow: hidden;
+      transition: all 0.6s ease;
+    }
+
+    .letter.show {
+      opacity: 1;
+      transform: translateY(0);
+      max-height: 600px;
+    }
+
+    .signature {
+      margin-top: 15px;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hint">Tap the cat 🐾</div>
+
+  <!-- TAP THIS -->
+  <div onclick="openLetter()">
+    <div class="cat">🐱</div>
+    <div class="envelope">💌</div>
+  </div>
+
+  <div class="letter" id="letter">
+    <h3>Dear You ❤️</h3>
+
+    <p>
+      I made this just for you,  
+      with a little help from a very important cat.
+    </p>
+
+    <p>
+      I hope this made you smile  
+      the way you make me smile.
+    </p>
+
+    <p class="signature">— Me 💕</p>
+  </div>
+
+  <script>
+    function openLetter() {
+      document.getElementById("letter").classList.toggle("show");
+    }
+  </script>
+
+</body>
+</html>
